@@ -17,6 +17,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Migrated internal agent skills and workflows from `.gemini/` legacy paths to standard structures.
 - Updated repository structure documentation and tools mapping in `AGENTS.md`.
 - Updated `tasks/todo.md` and `tasks/lessons.md`.
+- Updated `validate-skill.yml` workflow to trigger on and validate all skill directory changes under `skills/` instead of only `SKILL.md` files.
+
 
 ## [2.1.0] - 2026-04-13
 

@@ -4,11 +4,12 @@ on:
   push:
     branches: [main]
     paths:
-      - "**/SKILL.md"
+      - "skills/**"
   pull_request:
     branches: [main]
     paths:
-      - "**/SKILL.md"
+      - "skills/**"
+
 
 concurrency:
   group: validate-skill-${{ github.ref }}
@@ -37,11 +38,16 @@ jobs:
             HEAD=${{ github.event.after }}
           fi
 
-          # Find changed SKILL.md files and extract skill directories
+          # Find changed paths under skills/ and extract unique skill directories
           SKILLS=$(git diff --name-only $BASE $HEAD | \
-            grep 'SKILL.md$' | \
-            xargs -I {} dirname {} | \
+            grep '^skills/[^/]\+/' | \
+            cut -d/ -f1-2 | \
             sort -u | \
+            while read -r dir; do \
+              if [ -d "$dir" ] && [ "$dir" != "skills/dist" ]; then \
+                echo "$dir"; \
+              fi; \
+            done | \
             jq -R -s -c 'split("\n") | map(select(length > 0))')
 
           echo "skills=$SKILLS" >> $GITHUB_OUTPUT
