@@ -114,7 +114,7 @@ Map the competitive landscape for your selected niche, extract pricing/feature i
 | Type | Resource |
 |------|----------|
 | **MCP Tools** | `firecrawl_search`, `firecrawl_scrape`, `firecrawl_extract`, `firecrawl_map` |
-| **Skills** | `.gemini/skills/competitor-analysis/` |
+| **Skills** | `skills/competitor-analysis/` |
 | **Slash Commands** | `/run-playbook 0. Idea/0.4 Competitor Analysis` |
 
 ## Success Criteria

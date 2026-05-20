@@ -70,7 +70,7 @@ Write them down. Don't filter yet.
 | Type | Resource |
 |------|----------|
 | **MCP Tools** | `firecrawl_search`, `firecrawl_scrape` |
-| **Skills** | `.gemini/skills/market-research/` |
+| **Skills** | `skills/market-research/` |
 | **Slash Commands** | — |
 
 ## Success Criteria

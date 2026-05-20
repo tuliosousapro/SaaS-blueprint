@@ -88,7 +88,7 @@ Document all assumptions in `MARKET_SIZE.md`.
 | Type | Resource |
 |------|----------|
 | **MCP Tools** | `firecrawl_search`, `firecrawl_scrape`, `firecrawl_extract` |
-| **Skills** | `.gemini/skills/market-research/` |
+| **Skills** | `skills/market-research/` |
 | **Slash Commands** | `/run-playbook 0. Idea/0.2 Market Research` |
 
 ## Success Criteria

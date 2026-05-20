@@ -34,7 +34,7 @@ Help the {USER} create a high-profitable SaaS called {APP_NAME}. You must interv
 - **Format:** Objective → Deliverables → Prerequisites → Action Steps → Agent Context → Vibe Coding Prompts → Success Criteria → Cross-References
 - **Rule:** If a playbook is generic boilerplate, rewrite it using the `playbook-writer` skill before executing it.
 
-### Skills (`.gemini/skills/`)
+### Skills (`skills/`)
 
 | Skill                  | Purpose                                                                 |
 | ---------------------- | ----------------------------------------------------------------------- |
@@ -46,7 +46,7 @@ Help the {USER} create a high-profitable SaaS called {APP_NAME}. You must interv
 | `conventional-commits` | Conventional Commits enforcement for git messages                       |
 | `semantic-versioning`  | Automated SemVer logic and multi-file version synchronization           |
 
-### Workflows (`.gemini/workflows/`)
+### Workflows (`workflows/`)
 
 | Command               | Purpose                                                  |
 | --------------------- | -------------------------------------------------------- |

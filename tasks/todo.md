@@ -13,13 +13,13 @@
 
 ## Path Migration Phase
 
-- [ ] Create feature branch `fix/legacy-skill-paths`
-- [ ] Migrate path references in `BRAINIAC/GEMINI.md`
-- [ ] Migrate path references in `BRAINIAC/0. Idea/0.5 Opportunity Mapping/Opportunity Mapping Playbook.md`
-- [ ] Migrate path references in `BRAINIAC/0. Idea/0.4 Competitor Analysis/Competitor Analysis Playbook.md`
-- [ ] Migrate path references in `BRAINIAC/0. Idea/0.3 Niche Selection/Niche Selection Playbook.md`
-- [ ] Migrate path references in `BRAINIAC/0. Idea/0.2 Market Research/Market Research Playbook.md`
-- [ ] Migrate path references in `BRAINIAC/0. Idea/0.1 Problem Discovery/Problem Discovery Playbook.md`
-- [ ] Verify no references to legacy `.gemini/skills/` or `.gemini/workflows/` remain in playbooks
+- [x] Use current branch (no need to branch per user instruction)
+- [x] Migrate path references in `BRAINIAC/GEMINI.md`
+- [x] Migrate path references in `BRAINIAC/0. Idea/0.5 Opportunity Mapping/Opportunity Mapping Playbook.md`
+- [x] Migrate path references in `BRAINIAC/0. Idea/0.4 Competitor Analysis/Competitor Analysis Playbook.md`
+- [x] Migrate path references in `BRAINIAC/0. Idea/0.3 Niche Selection/Niche Selection Playbook.md`
+- [x] Migrate path references in `BRAINIAC/0. Idea/0.2 Market Research/Market Research Playbook.md`
+- [x] Migrate path references in `BRAINIAC/0. Idea/0.1 Problem Discovery/Problem Discovery Playbook.md`
+- [x] Verify no references to legacy `.gemini/skills/` or `.gemini/workflows/` remain in playbooks
 - [ ] Commit and push changes
 

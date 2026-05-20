@@ -73,7 +73,7 @@ Synthesize all Phase 0 outputs into a single opportunity assessment that produce
 **Input:** All Phase 0 data
 **Output:** `VALIDATION_SCORECARD.md` — the 5-dimension scoring (Problem Severity, Willingness to Pay, Market Timing, Founder-Market Fit, Execution Feasibility) with evidence and go/no-go recommendation.
 
-Follow the exact framework in `.gemini/skills/idea-validator/SKILL.md`.
+Follow the exact framework in `skills/idea-validator/SKILL.md`.
 
 ### Step 3: Make the Go/No-Go Decision
 **Tool/Agent:** Decision framework
@@ -117,7 +117,7 @@ Return to 0.1 Problem Discovery with hypothesis: {new direction}.
 | Type | Resource |
 |------|----------|
 | **MCP Tools** | — (synthesis module, no external scraping needed) |
-| **Skills** | `.gemini/skills/idea-validator/` |
+| **Skills** | `skills/idea-validator/` |
 | **Slash Commands** | `/phase-status Idea` (to verify all prereqs are complete) |
 
 ## Success Criteria

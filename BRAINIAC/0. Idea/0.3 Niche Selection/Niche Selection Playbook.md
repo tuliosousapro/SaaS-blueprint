@@ -94,7 +94,7 @@ Plus 3 alternative taglines under 10 words each.
 | Type | Resource |
 |------|----------|
 | **MCP Tools** | `firecrawl_search` |
-| **Skills** | `.gemini/skills/market-research/` |
+| **Skills** | `skills/market-research/` |
 | **Slash Commands** | — |
 
 ## Success Criteria
