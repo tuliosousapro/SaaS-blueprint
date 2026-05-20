@@ -28,6 +28,6 @@
 - [x] Rename non-standard skill Markdown files under `skills/` using `git mv`
 - [x] Update all references to the old skill filenames across the codebase
 - [x] Verify no references to old filenames remain and sync script/workflows run successfully
-- [ ] Commit and push changes
+- [x] Commit and push changes
 
 
