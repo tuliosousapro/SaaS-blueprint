@@ -1,0 +1,20 @@
+{
+  "name": "SaaS-blueprint",
+  "owner": {
+    "name": "Tulio Sousa",
+    "url": "https://github.com/tuliosousapro"
+  },
+  "plugins": [
+    {
+      "name": "SaaS-blueprint",
+      "source": ".",
+      "description": "4 marketing skills",
+      "skills": [
+        "./skills/create-llms",
+        "./skills/create-readme",
+        "./skills/semantic-versioning",
+        "./skills/update-llms"
+      ]
+    }
+  ]
+}

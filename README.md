@@ -46,6 +46,19 @@ Designed for founders who want speed, clarity, and execution without chaos.
 The [Dummy Data](Dummy Data/) directory is a **plug‑and‑play AI playbook library**.  
 Each folder contains a `PLAYBOOK.md` designed to be executed by an AI agent.
 
+## 🛠️ Agent Skills
+
+This repository contains custom Agent Skills that conform to the [Agent Skills specification](https://agentskills.io/specification.md):
+
+<!-- SKILLS:START -->
+| Skill | Description |
+|-------|-------------|
+| [create-llms](skills/create-llms/) | Create an llms.txt file from scratch based on repository structure following the llms.txt specification at... |
+| [create-readme](skills/create-readme/) | Intelligent README.md generation prompt that analyzes project documentation structure and creates comprehensive... |
+| [semantic-versioning](skills/semantic-versioning/) | Manages project versioning following Semantic Versioning (SemVer) principles. Calculates increments based on changes... |
+| [update-llms](skills/update-llms/) | Update the llms.txt file in the root folder to reflect changes in documentation or specifications following the... |
+<!-- SKILLS:END -->
+
 ### 🔄 The SaaS Lifecycle
 
 <table>

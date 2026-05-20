@@ -113,7 +113,7 @@ function updateReadme(skills) {
   const content = fs.readFileSync(README_FILE, "utf8");
 
   // Match content between skill list markers
-  const tableRegex = /(<!-- SKILLS:START -->\n)[\s\S]*?(\n<!-- SKILLS:END -->)/;
+  const tableRegex = /(<!-- SKILLS:START -->\r?\n)[\s\S]*?(\r?\n<!-- SKILLS:END -->)/;
   const newTable = generateSkillsTable(skills);
 
   if (!tableRegex.test(content)) {
@@ -135,7 +135,38 @@ function updateReadme(skills) {
  * Update marketplace.json with skills list
  */
 function updateMarketplace(skills) {
-  const marketplace = JSON.parse(fs.readFileSync(MARKETPLACE_FILE, "utf8"));
+  let marketplace;
+  if (fs.existsSync(MARKETPLACE_FILE)) {
+    try {
+      marketplace = JSON.parse(fs.readFileSync(MARKETPLACE_FILE, "utf8"));
+    } catch (e) {
+      console.error(`Error parsing ${MARKETPLACE_FILE}:`, e);
+    }
+  }
+
+  if (!marketplace) {
+    marketplace = {
+      name: "SaaS-blueprint",
+      owner: {
+        name: "Tulio Sousa",
+        url: "https://github.com/tuliosousapro"
+      },
+      plugins: [
+        {
+          name: "SaaS-blueprint",
+          source: ".",
+          description: "0 marketing skills",
+          skills: []
+        }
+      ]
+    };
+  }
+
+  const dir = path.dirname(MARKETPLACE_FILE);
+  if (!fs.existsSync(dir)) {
+    fs.mkdirSync(dir, { recursive: true });
+  }
+
   const plugin = marketplace.plugins[0];
   const existingSkills = plugin.skills || [];
   const currentSkills = skills.map((s) => s.path);
