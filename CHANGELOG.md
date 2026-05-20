@@ -18,6 +18,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Updated repository structure documentation and tools mapping in `AGENTS.md`.
 - Updated `tasks/todo.md` and `tasks/lessons.md`.
 - Updated `validate-skill.yml` workflow to trigger on and validate all skill directory changes under `skills/` instead of only `SKILL.md` files.
+- Audited all 14 skills against the Agent Skills specification and resolved all frontmatter validation errors and warnings.
+- Updated description frontmatter for 12 skills to include required trigger phrases and related skill references.
+- Adjusted `validate-skills.sh` and `validate-skills-official.sh` to skip the `dist/` directory.
 
 
 ## [2.1.0] - 2026-04-13
