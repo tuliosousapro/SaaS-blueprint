@@ -11,3 +11,4 @@
 ## Corrections
 
 - **Categorization:** "First Customers" playbooks belong in `8. Acquisition`, not `14. Growth`. Growth is for scaling validated channels; Acquisition is for initial discovery and channel validation.
+- **Git Workflow:** Work directly on the current active branch if instructed by the user instead of enforcing a new branch.
