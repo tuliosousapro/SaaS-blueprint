@@ -53,8 +53,18 @@ This repository contains custom Agent Skills that conform to the [Agent Skills s
 <!-- SKILLS:START -->
 | Skill | Description |
 |-------|-------------|
+| [Changelog](skills/changelog/) | Generates and maintains changelogs following Keep a Changelog format (https://keepachangelog.com/). Tracks Added,... |
+| [Competitor Analysis](skills/competitor-analysis/) | Structured competitor teardown skill. Scrapes competitor sites, extracts pricing/features/positioning, builds... |
+| [Conventional Commits](skills/conventional-commits/) | Enforces Conventional Commits format (https://www.conventionalcommits.org/) for all git commit messages. Provides... |
 | [create-llms](skills/create-llms/) | Create an llms.txt file from scratch based on repository structure following the llms.txt specification at... |
 | [create-readme](skills/create-readme/) | Intelligent README.md generation prompt that analyzes project documentation structure and creates comprehensive... |
+| [Git Control](skills/git-control/) | Standardizes git operations, branch management, and disaster recovery to ensure high-fidelity version control. |
+| [Idea Validator](skills/idea-validator/) | Structured validation framework that scores ideas on problem severity, willingness-to-pay, market timing, and... |
+| [Market Research](skills/market-research/) | Deep web research skill using Firecrawl MCP. Scrapes competitors, estimates TAM/SAM/SOM, analyzes trends, and compiles... |
+| [MCP Documentation](skills/mcp-documentation/) | Reference and learning guide for the Model Context Protocol (MCP) specification and implementation. |
+| [MCP Reference Servers](skills/mcp-reference-servers/) | Guidance on using and integrating official reference servers from the Model Context Protocol GitHub repository. |
+| [MCP Server Registry](skills/mcp-server-registry/) | Instructions for discovery and usage of servers through the official Model Context Protocol (MCP) registry. |
+| [Playbook Writer](skills/playbook-writer/) | Meta-skill that generates compliant PLAYBOOK.md files following the BRAINIAC template. Takes a module name + phase... |
 | [semantic-versioning](skills/semantic-versioning/) | Manages project versioning following Semantic Versioning (SemVer) principles. Calculates increments based on changes... |
 | [update-llms](skills/update-llms/) | Update the llms.txt file in the root folder to reflect changes in documentation or specifications following the... |
 <!-- SKILLS:END -->

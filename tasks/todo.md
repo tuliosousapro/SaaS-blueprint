@@ -21,5 +21,13 @@
 - [x] Migrate path references in `BRAINIAC/0. Idea/0.2 Market Research/Market Research Playbook.md`
 - [x] Migrate path references in `BRAINIAC/0. Idea/0.1 Problem Discovery/Problem Discovery Playbook.md`
 - [x] Verify no references to legacy `.gemini/skills/` or `.gemini/workflows/` remain in playbooks
+- [x] Commit and push changes
+
+## Standardize Skill Filenames to SKILL.md
+
+- [x] Rename non-standard skill Markdown files under `skills/` using `git mv`
+- [x] Update all references to the old skill filenames across the codebase
+- [x] Verify no references to old filenames remain and sync script/workflows run successfully
 - [ ] Commit and push changes
+
 
