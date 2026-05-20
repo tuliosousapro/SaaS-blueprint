@@ -1,6 +1,6 @@
 ---
-name: MCP Reference Servers
-description: Guidance on using and integrating official reference servers from the Model Context Protocol GitHub repository.
+name: mcp-reference-servers
+description: Guidance on using and integrating official reference servers. Use when building custom servers or deploying standard configurations. For server listings, see mcp-server-registry.
 ---
 
 # MCP Reference Servers Skill

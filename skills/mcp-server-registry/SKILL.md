@@ -1,6 +1,6 @@
 ---
-name: MCP Server Registry
-description: Instructions for discovery and usage of servers through the official Model Context Protocol (MCP) registry.
+name: mcp-server-registry
+description: Instructions for discovery and usage of servers through the official MCP registry. Use when discovering new integrations. For building custom servers, see mcp-reference-servers.
 ---
 
 # MCP Server Registry Skill

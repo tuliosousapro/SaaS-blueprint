@@ -1,6 +1,6 @@
 ---
-name: Idea Validator
-description: Structured validation framework that scores ideas on problem severity, willingness-to-pay, market timing, and founder-market fit. Produces a go/no-go recommendation.
+name: idea-validator
+description: Structured validation framework that scores product ideas. Use when evaluating problem severity, willingness-to-pay, or founder-market fit. For market intelligence, see market-research.
 ---
 
 # Idea Validator Skill

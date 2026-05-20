@@ -52,6 +52,9 @@ echo ""
 # Validate each skill
 for skill_dir in "$SKILLS_DIR"/*/; do
     skill_name=$(basename "$skill_dir")
+    if [[ "$skill_name" == "dist" ]]; then
+        continue
+    fi
     printf "  %-30s" "$skill_name"
 
     output=$(skills-ref validate "$skill_dir" 2>&1)

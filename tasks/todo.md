@@ -30,4 +30,22 @@
 - [x] Verify no references to old filenames remain and sync script/workflows run successfully
 - [x] Commit and push changes
 
+## Skill Compliance Audit & Fixes
+
+- [x] Create feature branch `feat/skills-compliance` (Skipped per user instructions)
+- [x] Fix frontmatter name in `skills/changelog/SKILL.md`
+- [x] Fix frontmatter name in `skills/competitor-analysis/SKILL.md`
+- [x] Fix frontmatter name in `skills/conventional-commits/SKILL.md`
+- [x] Fix frontmatter name in `skills/git-control/SKILL.md`
+- [x] Fix frontmatter name in `skills/idea-validator/SKILL.md`
+- [x] Fix frontmatter name in `skills/market-research/SKILL.md`
+- [x] Fix frontmatter name in `skills/mcp-documentation/SKILL.md`
+- [x] Fix frontmatter name in `skills/mcp-reference-servers/SKILL.md`
+- [x] Fix frontmatter name in `skills/mcp-server-registry/SKILL.md`
+- [x] Fix frontmatter name in `skills/playbook-writer/SKILL.md`
+- [x] Enhance description frontmatter with trigger phrases and related references for all skills
+- [x] Run compliance audit script to verify no remaining errors or warnings
+- [ ] Commit and push changes
+
+
 

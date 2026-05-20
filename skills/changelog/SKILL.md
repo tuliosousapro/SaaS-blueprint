@@ -1,6 +1,6 @@
 ---
-name: Changelog
-description: Generates and maintains changelogs following Keep a Changelog format (https://keepachangelog.com/). Tracks Added, Changed, Deprecated, Removed, Fixed, Security per version.
+name: changelog
+description: Generates and maintains changelogs following Keep a Changelog format. Use when updating release notes, finishing tasks, or tagging versions. For version bumps, see semantic-versioning.
 ---
 
 # Changelog Skill

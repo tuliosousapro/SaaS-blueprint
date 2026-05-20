@@ -1,6 +1,6 @@
 ---
-name: Competitor Analysis
-description: Structured competitor teardown skill. Scrapes competitor sites, extracts pricing/features/positioning, builds comparison matrices, and identifies strategic gaps.
+name: competitor-analysis
+description: Structured competitor teardown skill. Use when scraping competitor sites, extracting pricing/features/positioning, or analyzing strategic gaps. For general research, see market-research.
 ---
 
 # Competitor Analysis Skill

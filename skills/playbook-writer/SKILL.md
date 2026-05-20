@@ -1,6 +1,6 @@
 ---
-name: Playbook Writer
-description: Meta-skill that generates compliant PLAYBOOK.md files following the BRAINIAC template. Takes a module name + phase context and produces actionable, module-specific content.
+name: playbook-writer
+description: Meta-skill that generates compliant PLAYBOOK.md files following the BRAINIAC template. Use when creating or editing modules in the command center. For general readme creation, see create-readme.
 ---
 
 # Playbook Writer Skill

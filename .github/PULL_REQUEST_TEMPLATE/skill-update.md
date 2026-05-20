@@ -19,3 +19,6 @@
 - [ ] `SKILL.md` is still under 500 lines
 - [ ] No sensitive data or credentials
 - [ ] Tested locally with AI agent
+- [ ] `name` matches directory name exactly
+- [ ] `name` follows naming rules (lowercase, hyphens, no `--`)
+- [ ] `description` is 1-1024 chars with trigger phrases

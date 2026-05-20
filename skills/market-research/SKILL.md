@@ -1,6 +1,6 @@
 ---
-name: Market Research
-description: Deep web research skill using Firecrawl MCP. Scrapes competitors, estimates TAM/SAM/SOM, analyzes trends, and compiles structured market intelligence reports.
+name: market-research
+description: Deep web research skill using Firecrawl MCP. Use when estimating market size (TAM/SAM/SOM), analyzing trends, or scraping competitors. For competitor teardowns, see competitor-analysis.
 ---
 
 # Market Research Skill

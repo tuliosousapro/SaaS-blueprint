@@ -1,6 +1,6 @@
 ---
-name: Conventional Commits
-description: Enforces Conventional Commits format (https://www.conventionalcommits.org/) for all git commit messages. Provides templates and validation rules.
+name: conventional-commits
+description: Enforces Conventional Commits format for git commit messages. Use when formatting commits or validating message structures. For git commands, see git-control.
 ---
 
 # Conventional Commits Skill

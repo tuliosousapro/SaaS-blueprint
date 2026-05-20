@@ -1,6 +1,6 @@
 ---
-name: Git Control
-description: Standardizes git operations, branch management, and disaster recovery to ensure high-fidelity version control.
+name: git-control
+description: Standardizes git operations, branch management, and disaster recovery. Use when committing, branching, or resolving conflicts. For commit formatting, see conventional-commits.
 ---
 
 # Git Control Skill
