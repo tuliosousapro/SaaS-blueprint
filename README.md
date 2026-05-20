@@ -53,20 +53,20 @@ This repository contains custom Agent Skills that conform to the [Agent Skills s
 <!-- SKILLS:START -->
 | Skill | Description |
 |-------|-------------|
-| [Changelog](skills/changelog/) | Generates and maintains changelogs following Keep a Changelog format (https://keepachangelog.com/). Tracks Added,... |
-| [Competitor Analysis](skills/competitor-analysis/) | Structured competitor teardown skill. Scrapes competitor sites, extracts pricing/features/positioning, builds... |
-| [Conventional Commits](skills/conventional-commits/) | Enforces Conventional Commits format (https://www.conventionalcommits.org/) for all git commit messages. Provides... |
-| [create-llms](skills/create-llms/) | Create an llms.txt file from scratch based on repository structure following the llms.txt specification at... |
+| [changelog](skills/changelog/) | Generates and maintains changelogs following Keep a Changelog format. Use when updating release notes, finishing tasks,... |
+| [competitor-analysis](skills/competitor-analysis/) | Structured competitor teardown skill. Use when scraping competitor sites, extracting pricing/features/positioning, or... |
+| [conventional-commits](skills/conventional-commits/) | Enforces Conventional Commits format for git commit messages. Use when formatting commits or validating message... |
+| [create-llms](skills/create-llms/) | Creates an llms.txt file from scratch based on repository structure. Use when configuring LLM discovery files. For... |
 | [create-readme](skills/create-readme/) | Intelligent README.md generation prompt that analyzes project documentation structure and creates comprehensive... |
-| [Git Control](skills/git-control/) | Standardizes git operations, branch management, and disaster recovery to ensure high-fidelity version control. |
-| [Idea Validator](skills/idea-validator/) | Structured validation framework that scores ideas on problem severity, willingness-to-pay, market timing, and... |
-| [Market Research](skills/market-research/) | Deep web research skill using Firecrawl MCP. Scrapes competitors, estimates TAM/SAM/SOM, analyzes trends, and compiles... |
-| [MCP Documentation](skills/mcp-documentation/) | Reference and learning guide for the Model Context Protocol (MCP) specification and implementation. |
-| [MCP Reference Servers](skills/mcp-reference-servers/) | Guidance on using and integrating official reference servers from the Model Context Protocol GitHub repository. |
-| [MCP Server Registry](skills/mcp-server-registry/) | Instructions for discovery and usage of servers through the official Model Context Protocol (MCP) registry. |
-| [Playbook Writer](skills/playbook-writer/) | Meta-skill that generates compliant PLAYBOOK.md files following the BRAINIAC template. Takes a module name + phase... |
+| [git-control](skills/git-control/) | Standardizes git operations, branch management, and disaster recovery. Use when committing, branching, or resolving... |
+| [idea-validator](skills/idea-validator/) | Structured validation framework that scores product ideas. Use when evaluating problem severity, willingness-to-pay, or... |
+| [market-research](skills/market-research/) | Deep web research skill using Firecrawl MCP. Use when estimating market size (TAM/SAM/SOM), analyzing trends, or... |
+| [mcp-documentation](skills/mcp-documentation/) | Reference and learning guide for the Model Context Protocol (MCP). Use when implementing clients/servers or debugging... |
+| [mcp-reference-servers](skills/mcp-reference-servers/) | Guidance on using and integrating official reference servers. Use when building custom servers or deploying standard... |
+| [mcp-server-registry](skills/mcp-server-registry/) | Instructions for discovery and usage of servers through the official MCP registry. Use when discovering new... |
+| [playbook-writer](skills/playbook-writer/) | Meta-skill that generates compliant PLAYBOOK.md files following the BRAINIAC template. Use when creating or editing... |
 | [semantic-versioning](skills/semantic-versioning/) | Manages project versioning following Semantic Versioning (SemVer) principles. Calculates increments based on changes... |
-| [update-llms](skills/update-llms/) | Update the llms.txt file in the root folder to reflect changes in documentation or specifications following the... |
+| [update-llms](skills/update-llms/) | Updates the llms.txt file to reflect changes in documentation. Use when editing repository details or specifications.... |
 <!-- SKILLS:END -->
 
 ### 🔄 The SaaS Lifecycle
