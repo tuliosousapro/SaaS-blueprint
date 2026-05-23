@@ -10,6 +10,8 @@ on:
     paths:
       - "skills/**"
 
+permissions:
+  contents: read
 
 concurrency:
   group: validate-skill-${{ github.ref }}
