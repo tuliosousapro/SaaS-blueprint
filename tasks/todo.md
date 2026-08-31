@@ -46,6 +46,3 @@
 - [x] Enhance description frontmatter with trigger phrases and related references for all skills
 - [x] Run compliance audit script to verify no remaining errors or warnings
 - [x] Commit and push changes
-
-
-

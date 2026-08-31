@@ -1,0 +1,30 @@
+{
+  "name": "SaaS-blueprint",
+  "owner": {
+    "name": "Tulio Sousa",
+    "url": "https://github.com/tuliosousapro"
+  },
+  "plugins": [
+    {
+      "name": "SaaS-blueprint",
+      "source": ".",
+      "description": "14 marketing skills",
+      "skills": [
+        "./skills/changelog",
+        "./skills/competitor-analysis",
+        "./skills/conventional-commits",
+        "./skills/create-llms",
+        "./skills/create-readme",
+        "./skills/git-control",
+        "./skills/idea-validator",
+        "./skills/market-research",
+        "./skills/mcp-documentation",
+        "./skills/mcp-reference-servers",
+        "./skills/mcp-server-registry",
+        "./skills/playbook-writer",
+        "./skills/semantic-versioning",
+        "./skills/update-llms"
+      ]
+    }
+  ]
+}
