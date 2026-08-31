@@ -1,0 +1,11 @@
+## Critical Guardrails
+
+- Always create a `.env` file and set all private API keys and secrets on it.
+- Always create a `.gitignore` file and setup `.env` to be added on '.gitignore'
+- NEVER print, log, or commit `.env` content or API keys.
+
+## Operational Workflow
+
+- **Root:** All projects live in `C:\Users\USER\PROJECT`.
+- If a project hasn't a folder yet, prompt user a project name and create a new folder on **Root**
+- Every new project MUST have `.env` (added to `.gitignore` immediately) and a `README.md` explaining the stack.
