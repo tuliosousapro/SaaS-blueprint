@@ -6,7 +6,7 @@ Submit your SaaS to these platforms to boost SEO, gain backlinks, and drive init
 - [Fazier](https://fazier.com/)
 - [Uneed](https://www.uneed.best/)
 - [Devhunt](https://devhunt.org/)
-- [Rank In Public](https://rankinpublic.xyz/)
+- [RankInPublic](https://rankinpublic.xyz/agents) — Curated SaaS directory & weekly tournament launchpad (DR 55) with a keyless Agent API (`POST /api/agent/submit`, `/llms.txt`).
 - [Founderplug](https://www.founderplug.com/)
 - [120+ SaaS Boilerplates](https://saasboilerplates.dev/)
 - [twelve.tools](https://twelve.tools/)
