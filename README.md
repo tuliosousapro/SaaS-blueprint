@@ -15,7 +15,7 @@ Designed for founders who want speed, clarity, and execution without chaos.
 > A modular, AI‑ready blueprint with 80+ specialized playbooks that turn ideas into revenue.  
 
 <p align="center">
-  <a href="https://opensource.org/licenses/MIT">    <img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge&logoColor=white" alt="MIT License"></a>  <a href="http://makeapullrequest.com">    <img src="https://img.shields.io/badge/PRs-welcome-blue.svg?style=for-the-badge&logo=github&logoColor=white&color=blue" alt="PRs Welcome"></a>  <a href="https://github.com/tuliosousapro/SaaS-blueprint">    <img src="https://img.shields.io/badge/Made%20for-Builders-purple.svg?style=for-the-badge&logo=github&logoColor=white&color=purple" alt="Made for Builders"></a>  <a href="https://github.com/tuliosousapro/SaaS-blueprint/tree/main/Dummy%20Data">    <img src="https://img.shields.io/badge/Playbooks-80%2B-orange.svg?style=for-the-badge&logo=github&logoColor=white&color=orange" alt="Playbooks"></a>  <a href="https://github.com/tuliosousapro/SaaS-blueprint/blob/main/VERSION.md">    <img src="https://img.shields.io/badge/Version-1.0-black.svg?style=for-the-badge&logo=github&logoColor=white&color=black" alt="Version"></a>  <a href="https://github.com/tuliosousapro/SaaS-blueprint/issues">    <img src="https://img.shields.io/github/issues/tuliosousapro/SaaS-blueprint?style=for-the-badge&logo=fireship&logoColor=white&color=fc9d08" alt="GitHub Issues"></a>  <a href="https://github.com/tuliosousapro/SaaS-blueprint/stargazers">    <img src="https://img.shields.io/github/stars/tuliosousapro/SaaS-blueprint?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=000&color=green" alt="GitHub Stars"></a>  <a href="https://github.com/tuliosousapro/SaaS-blueprint/commits">    <img src="https://img.shields.io/github/commit-activity/m/tuliosousapro/SaaS-blueprint?style=for-the-badge&logo=github&logoColor=white&label=commits&labelColor=000&color=green" alt="Commit Activity"></a>
+  <a href="https://opensource.org/licenses/MIT">    <img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge&logoColor=white" alt="MIT License"></a>  <a href="http://makeapullrequest.com">    <img src="https://img.shields.io/badge/PRs-welcome-blue.svg?style=for-the-badge&logo=github&logoColor=white&color=blue" alt="PRs Welcome"></a>  <a href="https://github.com/tuliosousapro/SaaS-blueprint">    <img src="https://img.shields.io/badge/Made%20for-Builders-purple.svg?style=for-the-badge&logo=github&logoColor=white&color=purple" alt="Made for Builders"></a>  <a href="https://github.com/tuliosousapro/SaaS-blueprint/tree/main/Dummy%20Data">    <img src="https://img.shields.io/badge/Playbooks-80%2B-orange.svg?style=for-the-badge&logo=github&logoColor=white&color=orange" alt="Playbooks"></a>  <a href="https://github.com/tuliosousapro/SaaS-blueprint/blob/main/CHANGELOG.md">    <img src="https://img.shields.io/badge/Version-2.1.0-black.svg?style=for-the-badge&logo=github&logoColor=white&color=black" alt="Version"></a>  <a href="https://github.com/tuliosousapro/SaaS-blueprint/issues">    <img src="https://img.shields.io/github/issues/tuliosousapro/SaaS-blueprint?style=for-the-badge&logo=fireship&logoColor=white&color=fc9d08" alt="GitHub Issues"></a>  <a href="https://github.com/tuliosousapro/SaaS-blueprint/stargazers">    <img src="https://img.shields.io/github/stars/tuliosousapro/SaaS-blueprint?style=for-the-badge&logo=github&logoColor=white&label=Stars&labelColor=000&color=green" alt="GitHub Stars"></a>  <a href="https://github.com/tuliosousapro/SaaS-blueprint/commits">    <img src="https://img.shields.io/github/commit-activity/m/tuliosousapro/SaaS-blueprint?style=for-the-badge&logo=github&logoColor=white&label=commits&labelColor=000&color=green" alt="Commit Activity"></a>
 </p>
 
 <br/>
@@ -45,6 +45,29 @@ Designed for founders who want speed, clarity, and execution without chaos.
 
 The [Dummy Data](Dummy Data/) directory is a **plug‑and‑play AI playbook library**.  
 Each folder contains a `PLAYBOOK.md` designed to be executed by an AI agent.
+
+## 🛠️ Agent Skills
+
+This repository contains custom Agent Skills that conform to the [Agent Skills specification](https://agentskills.io/specification.md):
+
+<!-- SKILLS:START -->
+| Skill | Description |
+|-------|-------------|
+| [changelog](skills/changelog/) | Generates and maintains changelogs following Keep a Changelog format. Use when updating release notes, finishing tasks,... |
+| [competitor-analysis](skills/competitor-analysis/) | Structured competitor teardown skill. Use when scraping competitor sites, extracting pricing/features/positioning, or... |
+| [conventional-commits](skills/conventional-commits/) | Enforces Conventional Commits format for git commit messages. Use when formatting commits or validating message... |
+| [create-llms](skills/create-llms/) | Creates an llms.txt file from scratch based on repository structure. Use when configuring LLM discovery files. For... |
+| [create-readme](skills/create-readme/) | Intelligent README.md generation prompt that analyzes project documentation structure and creates comprehensive... |
+| [git-control](skills/git-control/) | Standardizes git operations, branch management, and disaster recovery. Use when committing, branching, or resolving... |
+| [idea-validator](skills/idea-validator/) | Structured validation framework that scores product ideas. Use when evaluating problem severity, willingness-to-pay, or... |
+| [market-research](skills/market-research/) | Deep web research skill using Firecrawl MCP. Use when estimating market size (TAM/SAM/SOM), analyzing trends, or... |
+| [mcp-documentation](skills/mcp-documentation/) | Reference and learning guide for the Model Context Protocol (MCP). Use when implementing clients/servers or debugging... |
+| [mcp-reference-servers](skills/mcp-reference-servers/) | Guidance on using and integrating official reference servers. Use when building custom servers or deploying standard... |
+| [mcp-server-registry](skills/mcp-server-registry/) | Instructions for discovery and usage of servers through the official MCP registry. Use when discovering new... |
+| [playbook-writer](skills/playbook-writer/) | Meta-skill that generates compliant PLAYBOOK.md files following the BRAINIAC template. Use when creating or editing... |
+| [semantic-versioning](skills/semantic-versioning/) | Manages project versioning following Semantic Versioning (SemVer) principles. Calculates increments based on changes... |
+| [update-llms](skills/update-llms/) | Updates the llms.txt file to reflect changes in documentation. Use when editing repository details or specifications.... |
+<!-- SKILLS:END -->
 
 ### 🔄 The SaaS Lifecycle
 
@@ -298,14 +321,14 @@ Please [Read the Contributing Guide](CONTRIBUTING.md).
 - [ ] Add example outputs for each playbook  
 - [ ] Add community playbooks  
 - [ ] Add templates for landing pages, emails, funnels  
-- [ ] Add automation scripts, skills, and tools
-- [ ] Add changelog skill <https://keepachangelog.com/>
-- [ ] Add semantic versioning skill <https://semver.org/>
-- [ ] Add commit message skill <https://www.conventionalcommits.org/>
-- [ ] Add git control skill <https://git-scm.com/>
-- [ ] Add MCP server registry <https://registry.modelcontextprotocol.io/>
-- [ ] Add MCP reference servers <https://github.com/modelcontextprotocol/servers>
-- [ ] Add MCP documentation <https://modelcontextprotocol.io/>
+- [x] Add automation scripts, skills, and tools
+- [x] Add changelog skill <https://keepachangelog.com/>
+- [x] Add semantic versioning skill <https://semver.org/>
+- [x] Add commit message skill <https://www.conventionalcommits.org/>
+- [x] Add git control skill <https://git-scm.com/>
+- [x] Add MCP server registry <https://registry.modelcontextprotocol.io/>
+- [x] Add MCP reference servers <https://github.com/modelcontextprotocol/servers>
+- [x] Add MCP documentation <https://modelcontextprotocol.io/>
 
 ## 🌍 Used By  
 
@@ -319,7 +342,8 @@ Please [Read the Contributing Guide](CONTRIBUTING.md).
 
 ## 🙏 Acknowledgments
 
-- Shout out to [@hridoyreh](https://x.com/hridoyreh) for the folder blueprint.
+- Folder structure inspired by [@hridoyreh](https://x.com/hridoyreh)
+- Technical framework and skill validation logic inspired by [marketingskills](https://github.com/coreyhaines31/marketingskills) by [@coreyhainesco](https://x.com/coreyhainesco).
 
 ---
 
